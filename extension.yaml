@@ -4,7 +4,7 @@ lifecycle:
   data_migrations: []
 extension_id: flowsteward.xml
 kind: tool_provider
-version: 0.1.0
+version: 0.1.1
 release_stage: active
 billing_mode: free
 display_name: XML Tools
@@ -80,7 +80,7 @@ ui_manifest: ui/ui_manifest.yaml
 action_manifest: ui/actions/actions.yaml
 python_requirements:
 - name: lxml
-  version: 6.1.3
+  version: 6.2.0
   hashes:
-  - sha256:379f8a75cf6eb7eef0af074b55f49ab73b868388a98de14646abcdfa4564bb11
-  - sha256:f683dc6300317700025e41d89a43e0276692ded16113a3c43eab704d605c58e5
+  - sha256:51d08c097b52b2dc5868d770ec8b3a54d1003e47d7ab0d22409c6133f905a250
+  - sha256:039120c2f43d156a37cd2a2b57ba24658edf812180c3cecf99e5c8efe69dcb92
