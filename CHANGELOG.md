@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-11-30
+
+- Updated lxml to 6.2.0 in the Linux AMD64 and ARM64 bundles.
+
 ## 0.1.0 — 2026-11-18
 
 First release.

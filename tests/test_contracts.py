@@ -129,7 +129,7 @@ def test_every_file_input_and_output_has_its_policy() -> None:
 def test_the_manifest() -> None:
     manifest = _yaml("extension.yaml")
     assert manifest["extension_id"] == "flowsteward.xml"
-    assert manifest["version"] == "0.1.0"
+    assert manifest["version"] == "0.1.1"
     assert manifest["entrypoint"]["timeout_seconds"] == 600 == limits.STEP_TIMEOUT_SECONDS
     assert manifest["egress"] == {}
     assert manifest["external_effects"] == []
